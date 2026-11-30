@@ -1,1 +1,1 @@
-https://feelzsh1ver.github.io/zakrivayuschiy-teg-ad/
+https://github.com/feelzSh1ver/zakrivayuschiy-teg-ad
